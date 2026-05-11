@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ALTON FOOD JOINT | Gallery</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+  <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body class="bg-gray-50">
+
+  <!-- Header -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">
+        <h1><span class="pink">Maky</span> LUXURY</h1>
+      </div>
+      <ul class="nav-links">
+        <li><a href="index.html">HOME</a></li>
+        <li><a href="about.html">ABOUT</a></li>
+        <li><a href="gallery.html">GALLERY</a></li>
+        <li><a href="contact us.html">CONTACT US</a></li>
+      </ul>
+      <a href="book order.html" class="book-btn" style="text-decoration: none;">Book Order</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <header class="properties-hero" style="background-image: url(img/black-coffee2.jpg);">
+    <div class="hero-inner">
+      <h1 style="margin-top: -200px; margin-left: 10px; font-size: 4.2rem;">Our Gallery</h1>
+      <p style="margin-left: -355px; margin-top: -100px;">Discover extraordinary kinds of food</p>
+    </div>
+  </header>
+
+  <div class="main-content">
+    
+    <!-- Filter Sidebar -->
+    <aside class="filter-sidebar">
+      <h2>Filter Search</h2>
+      
+      <div class="filter-group">
+        <label>Price Range</label>
+        <input type="range" min="1000" max="9000" value="5000" class="price-slider">
+        <div class="price-labels">
+          <span>¢100</span>
+          <span>¢900</span>
+        </div>
+      </div>
+
+      <div class="filter-fields">
+        <div class="field">
+          <label>Foods</label>
+          <select>
+            <option>All Foods</option>
+            <option>black-coffee</option>
+            <option>Banana Drink</option>
+            <option>Pizza</option>
+            <option>Orange Drink</option>
+            <option>Strawberry Drink</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label>Food Type</label>
+          <select>
+            <option>All Types</option>
+            <option>Beakfast</option>
+            <option>Lunch</option>
+            <option>Snacks</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label>Sale or price</label>
+          <select>
+            <option>All</option>
+            <option>Sale</option>
+            <option>Price</option>
+          </select>
+        </div>
+      </div>
+
+      <button class="filter-btn">Apply Filter</button>
+    </aside>
+
+    <!-- Foods Grid -->
+    <main class="foods-list">
+      <div class="foods-grid">
+
+        <!-- Food Card 1 -->
+        <div class="food-card">
+          <div class="food-img-wrap">
+            <img src="img/black-coffee.jpg" alt="black-coffee">
+            <div class="price-tag">¢100</div>
+          </div>
+          <div class="food-info">
+            <h3>Black-coffee</h3>
+            <p>Coffee</p>
+            <button class="view-btn">View Details</button>
+          </div>
+        </div>
+
+        <!-- Food Card 2 -->
+        <div class="food-card">
+          <div class="food-img-wrap">
+            <img src="img/strawberry.png" alt="Strawberry">
+            <div class="price-tag">¢150</div>
+          </div>
+          <div class="food-info">
+            <h3>Strawberry Drink</h3>
+            <p>Strawberry</p>
+            <button class="view-btn">View Details</button>
+          </div>
+        </div>
+
+        <!-- Food Card 3 -->
+        <div class="food-card">
+          <div class="food-img-wrap">
+            <img src="img/banana drink.png" alt="Banana">
+            <div class="price-tag">¢100</div>
+          </div>
+          <div class="food-info">
+            <h3>Banana Drink</h3>
+            <p>Banana</p>
+            <button class="view-btn">View Details</button>
+          </div>
+        </div>
+
+        <!-- Food Card 4 -->
+        <div class="food-card">
+          <div class="food-img-wrap">
+            <img src="img/pizza.png" alt="Pizza">
+            <div class="price-tag">¢200</div>
+          </div>
+          <div class="food-info">
+            <h3>Pepperoni Pizza</h3>
+            <p>Pizza</p>
+            <button class="view-btn">View Details</button>
+          </div>
+        </div>
+
+        <!-- Food Card 5 -->
+        <div class="food-card">
+          <div class="food-img-wrap">
+            <img src="img/pineapple.png" alt="Pineapple">
+            <div class="price-tag">¢100</div>
+          </div>
+          <div class="food-info">
+            <h3>Pineapple cake</h3>
+            <p>Pineapple</p>
+            <button class="view-btn">View Details</button>
+          </div>
+        </div>
+
+        <!-- Food Card 6 -->
+        <div class="food-card">
+          <div class="food-img-wrap">
+            <img src="img/burger.jpg" alt="Burger">
+            <div class="price-tag">¢200</div>
+          </div>
+          <div class="food-info">
+            <h3>Burger</h3>
+            <p>Burger</p>
+            <button class="view-btn">View Details</button>
+          </div>
+        </div>
+
+        
+      </div>
+    </main>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-col">
+        <h5>Contact Us</h5>
+        <p>Phone: +233 206030445</p>
+        <p>Email: altonfoodjoint@gmail.com</p>
+      </div>
+      
+      <div class="footer-col">
+        <h5>Follow Us</h5>
+        <div class="social-icons">
+          <i class="fab fa-facebook-f"></i>
+          <i class="fab fa-instagram"></i>
+          <i class="fab fa-x-twitter"></i>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h5>Our Office</h5>
+        <p>Race Course Street<br>Lapaz, Accra</p>
+      </div>
+    </div>
+
+    <div class="copyright">
+      © 2026 Alton Food Joint. All rights reserved
+    </div>
+  </footer>
+
+</body>
+</html
